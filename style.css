@@ -1,0 +1,12 @@
+.video-gallery {
+    text-align: center;
+    padding: 30px;
+    background-color: lightblue;
+}
+
+.video-gallery video {
+    width: 80%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 15px;
+}
